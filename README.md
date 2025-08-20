@@ -1,5 +1,9 @@
-# 💫 About Me:
-# 👋 Hi, I’m Priyanshu Bhatt  <br><br>🎓 B.Tech CSE Student | 💻 Aspiring Full-Stack Developer | 🌱 Lifelong Learner  <br><br>🚀 Skills: HTML, CSS, JavaScript, React, Vue.js, Node.js, Express, PHP, Laravel, MongoDB, MySQL, Git, Postman  <br><br>📌 Passionate about web development, system design & product reliability.  <br>📫 Reach me at : aashubhatt90004@gmail.com | [LinkedIn](https://www.linkedin.com/in/priyanshubhatt1/)  <br>
+👋 Hi, I’m Priyanshu Bhatt  <br>
+🎓 I’m a B.Tech CSE student and love learning new technologies  <br>
+💻 I’m exploring MERN, Vue.js, Laravel, and cloud deployment  <br>
+🚀 I enjoy building web apps and solving real-world problems  <br>
+
+
 
 
 ## 🌐 Socials:
